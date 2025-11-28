@@ -7,18 +7,31 @@ Aqui estão a bibliotecas utilizadas junto com as outras páginas que a página 
 <img width="462" height="126" alt="image" src="https://github.com/user-attachments/assets/a762ab1e-4c1b-4d49-925f-6482c5c42289" />
 Função principal, faz o app rodar com materialapp.
 
+***
+
 <img width="663" height="673" alt="image" src="https://github.com/user-attachments/assets/d9ba424a-81cf-4d8a-8f5e-da0ebe395b68" />
 Botões que permitem a navegação interna do app. Essas são as funções voids e serão chamadas posteriormente.
+
+***
+
 
 <img width="365" height="53" alt="image" src="https://github.com/user-attachments/assets/e26537f7-6d4a-4f55-bf49-924ec73d2dd6" />
 
 SearchQuery, variável que vai receber o que o usuario escrever na barra de pesquisa; FocusNode() é a função de foco da search bar.
 
+
+***
+
+
 <img width="463" height="298" alt="image" src="https://github.com/user-attachments/assets/824431df-2912-47fb-806c-fee24192ef5a" />
+
 MainApp é o widget prinicipal, que recebe alterações durante sua execução (stateful), logo o mainappstate vai receber as variáveis que mudam;
 List <produtos> é da produtos.dart, sugestõesp é a classe de sugestões de produtos que aparecem quando voce pesquisa um produto na searchbar;
 Initstate é iniciado uma unica vez, enquanto o superinitstate chama a implementação da classe pai.
 carregarprodutos é uma função que puxa os produtos do json (e sera chamada posteriormente).
+
+***
+
 
 <img width="669" height="167" alt="image" src="https://github.com/user-attachments/assets/1a91d4ff-2ff3-4e2f-8cda-8e8e5df358be" />
 A função retorna um Future<void> e é assíncrona e não devolve nenhum valor. O async permite usar await dentro dela.
@@ -40,7 +53,11 @@ Filtra os produtos pela busca;
 Salva no sugestoesp;
 Limita as sugestões para no máximo 5 itens;
 Atualiza a interface com setState();
-O código mais embaixo é que muda a aparência do código.
+O código mais embaixo é que muda a aparência da appbar.
+
+
+***
+
 
 <img width="857" height="667" alt="image" src="https://github.com/user-attachments/assets/1e8b62b8-67e4-444e-84e6-b68d2afa0986" />
 Aqui é o body que contém uma stack (usada para nao dar conflito com a barra de pesquisar)
